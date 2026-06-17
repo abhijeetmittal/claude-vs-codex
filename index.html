@@ -631,68 +631,70 @@
                 </div>
             </div>
             <div class="hero-illo" aria-hidden="true">
-                <!-- Hand-drawn illustration: Brain (Claude) → You → Terminal (Codex) -->
-                <svg viewBox="0 0 320 360" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:320px;margin:0 auto;display:block;">
-                    <!-- Background card -->
-                    <rect x="8" y="8" width="304" height="344" rx="18" fill="white" stroke="#E7E5E4" stroke-width="1.5"/>
+                <!-- Two-column illustration: Claude (left) | Codex (right), no overlap -->
+                <svg viewBox="0 0 320 270" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:320px;margin:0 auto;display:block;">
 
-                    <!-- ---- CLAUDE / BRAIN ---- -->
-                    <g transform="translate(30, 18)">
-                        <!-- Brain shape (hand-drawn organic) -->
-                        <path d="M65,148 C40,138 18,112 26,82 C34,52 58,38 80,46 C83,24 104,10 126,22 C142,8 166,13 172,34 C192,28 208,50 200,72 C218,84 218,112 200,126 C200,142 184,158 164,152 C156,168 132,178 114,166 C98,180 68,172 65,148 Z" stroke="#6D28D9" stroke-width="2.5" fill="#F5F3FF" stroke-linecap="round" stroke-linejoin="round" filter="url(#rough)"/>
-                        <!-- Brain folds -->
-                        <path d="M82,96 C91,85 104,88 110,100" stroke="#8B5CF6" stroke-width="1.8" stroke-linecap="round" fill="none"/>
-                        <path d="M115,74 C124,62 140,66 144,80" stroke="#8B5CF6" stroke-width="1.8" stroke-linecap="round" fill="none"/>
-                        <path d="M76,118 C88,106 104,110 112,124" stroke="#8B5CF6" stroke-width="1.8" stroke-linecap="round" fill="none"/>
-                        <path d="M120,116 C132,104 148,109 154,124" stroke="#8B5CF6" stroke-width="1.8" stroke-linecap="round" fill="none"/>
-                        <path d="M92,138 C104,126 120,130 126,144" stroke="#8B5CF6" stroke-width="1.8" stroke-linecap="round" fill="none"/>
-                        <path d="M148,90 C158,78 172,84 174,100" stroke="#8B5CF6" stroke-width="1.8" stroke-linecap="round" fill="none"/>
-                        <!-- Sparkles around brain -->
-                        <text x="188" y="38" font-family="serif" font-size="18" fill="#A78BFA">✦</text>
-                        <text x="12" y="65" font-family="serif" font-size="13" fill="#C4B5FD">✦</text>
-                        <text x="170" y="162" font-family="serif" font-size="10" fill="#DDD6FE">✦</text>
-                        <!-- Label -->
-                        <text x="113" y="202" font-family="Caveat, cursive" font-size="22" font-weight="700" fill="#6D28D9" text-anchor="middle">Claude</text>
-                        <text x="113" y="222" font-family="Caveat, cursive" font-size="14" fill="#7C3AED" text-anchor="middle">thinking partner</text>
-                    </g>
+                    <!-- Card background -->
+                    <rect x="8" y="8" width="304" height="254" rx="16" fill="white" stroke="#E7E5E4" stroke-width="1.5"/>
 
-                    <!-- ---- HANDOFF ARROW ---- -->
-                    <g transform="translate(120, 240)">
-                        <path d="M5,20 C18,12 42,12 62,20" stroke="#D97706" stroke-width="2.5" stroke-dasharray="5,4" fill="none" stroke-linecap="round"/>
-                        <path d="M54,12 L64,20 L54,28" stroke="#D97706" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-                        <!-- YOU label -->
-                        <rect x="22" y="-2" width="26" height="18" rx="4" fill="#FEF3C7" stroke="#FDE68A" stroke-width="1.5"/>
-                        <text x="35" y="12" font-family="Caveat, cursive" font-size="10" font-weight="700" fill="#92400E" text-anchor="middle">you</text>
-                    </g>
+                    <!-- Soft column tints -->
+                    <rect x="9" y="9" width="149" height="252" rx="15" fill="#F8F6FF"/>
+                    <rect x="162" y="9" width="149" height="252" rx="15" fill="#F0F8FF"/>
 
-                    <!-- ---- CODEX / TERMINAL ---- -->
-                    <g transform="translate(186, 18)">
-                        <!-- Terminal window -->
-                        <rect x="4" y="28" width="110" height="98" rx="9" fill="#EFF8FF" stroke="#0369A1" stroke-width="2.5" filter="url(#rough)"/>
-                        <!-- Title bar -->
-                        <rect x="4" y="28" width="110" height="26" rx="9" fill="#0369A1"/>
-                        <rect x="4" y="43" width="110" height="11" fill="#0369A1"/>
-                        <!-- Window dots -->
-                        <circle cx="18" cy="41" r="4.5" fill="#7DD3FC"/>
-                        <circle cx="32" cy="41" r="4.5" fill="#7DD3FC"/>
-                        <circle cx="46" cy="41" r="4.5" fill="#7DD3FC"/>
-                        <!-- Code lines -->
-                        <path d="M17,66 L60,66" stroke="#38BDF8" stroke-width="2" stroke-linecap="round"/>
-                        <path d="M17,78 L82,78" stroke="#38BDF8" stroke-width="2" stroke-linecap="round"/>
-                        <path d="M17,90 L48,90" stroke="#38BDF8" stroke-width="2" stroke-linecap="round"/>
-                        <path d="M17,102 L70,102" stroke="#38BDF8" stroke-width="2" stroke-linecap="round"/>
-                        <!-- Cursor -->
-                        <rect x="53" y="84" width="7" height="13" rx="1" fill="#0369A1" opacity="0.8"/>
-                        <!-- Verified badge -->
-                        <circle cx="104" cy="124" r="15" fill="#F0FDF4" stroke="#22C55E" stroke-width="2.2"/>
-                        <path d="M97,124 L102,130 L113,118" stroke="#15803D" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
-                        <!-- Label -->
-                        <text x="59" y="168" font-family="Caveat, cursive" font-size="22" font-weight="700" fill="#0369A1" text-anchor="middle">Codex</text>
-                        <text x="59" y="188" font-family="Caveat, cursive" font-size="14" fill="#0284C7" text-anchor="middle">execution agent</text>
-                    </g>
+                    <!-- Centre divider -->
+                    <line x1="160" y1="28" x2="160" y2="242" stroke="#E7E5E4" stroke-width="1" stroke-dasharray="4,4"/>
 
-                    <!-- Decorative scribble at bottom -->
-                    <path d="M30,336 C70,330 90,342 130,334 C170,326 200,340 240,334 C260,331 275,337 290,334" stroke="#E7E5E4" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+                    <!-- ══ LEFT: CLAUDE BRAIN ══
+                         Brain blob: absolute x 22–130, y 40–120 -->
+                    <!-- Brain fill -->
+                    <path d="M40,116 C24,106 18,90 22,74 C26,58 38,52 50,56 C54,42 66,36 78,44 C86,34 100,36 104,50 C116,44 124,56 120,70 C132,78 130,96 118,104 C114,118 98,126 86,116 C78,126 56,126 40,116 Z" fill="#EDE9FE" stroke="#6D28D9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    <!-- Brain folds -->
+                    <path d="M52,76 C58,68 70,70 74,80" stroke="#8B5CF6" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+                    <path d="M74,60 C80,52 92,54 94,64" stroke="#8B5CF6" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+                    <path d="M46,96 C54,86 68,90 70,100" stroke="#8B5CF6" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+                    <path d="M72,92 C80,82 94,86 96,98" stroke="#8B5CF6" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+                    <!-- Sparkles -->
+                    <text x="20" y="48" font-family="serif" font-size="11" fill="#C4B5FD">✦</text>
+                    <text x="116" y="36" font-family="serif" font-size="9" fill="#DDD6FE">✦</text>
+                    <!-- Claude labels -->
+                    <text x="75" y="152" font-family="Caveat, cursive" font-size="20" font-weight="700" fill="#6D28D9" text-anchor="middle">Claude</text>
+                    <text x="75" y="169" font-family="Caveat, cursive" font-size="13" fill="#7C3AED" text-anchor="middle">thinking partner</text>
+
+                    <!-- ══ CENTRE: YOU → HANDOFF ARROW ══ -->
+                    <!-- Arrow from left to right at y=92 -->
+                    <path d="M132,92 C140,86 150,86 168,92" stroke="#D97706" stroke-width="2" stroke-dasharray="4,3" fill="none" stroke-linecap="round"/>
+                    <path d="M161,84 L170,92 L161,100" stroke="#D97706" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+                    <!-- YOU chip above arrow -->
+                    <rect x="138" y="72" width="24" height="15" rx="4" fill="#FEF3C7" stroke="#FDE68A" stroke-width="1.2"/>
+                    <text x="150" y="83" font-family="Caveat, cursive" font-size="9" font-weight="700" fill="#92400E" text-anchor="middle">you</text>
+
+                    <!-- ══ RIGHT: CODEX TERMINAL ══
+                         Terminal: absolute x 184–292, y 40–120 -->
+                    <!-- Terminal outer rect -->
+                    <rect x="184" y="40" width="108" height="80" rx="8" fill="#EFF8FF" stroke="#0369A1" stroke-width="2"/>
+                    <!-- Title bar -->
+                    <rect x="184" y="40" width="108" height="22" rx="8" fill="#0369A1"/>
+                    <rect x="184" y="52" width="108" height="10" fill="#0369A1"/>
+                    <!-- Traffic light dots -->
+                    <circle cx="198" cy="51" r="4" fill="#7DD3FC"/>
+                    <circle cx="211" cy="51" r="4" fill="#7DD3FC"/>
+                    <circle cx="224" cy="51" r="4" fill="#7DD3FC"/>
+                    <!-- Code lines -->
+                    <path d="M196,72 L234,72" stroke="#38BDF8" stroke-width="1.8" stroke-linecap="round"/>
+                    <path d="M196,82 L258,82" stroke="#38BDF8" stroke-width="1.8" stroke-linecap="round"/>
+                    <path d="M196,92 L228,92" stroke="#38BDF8" stroke-width="1.8" stroke-linecap="round"/>
+                    <path d="M196,102 L246,102" stroke="#38BDF8" stroke-width="1.8" stroke-linecap="round"/>
+                    <!-- Cursor blink -->
+                    <rect x="232" y="87" width="6" height="11" rx="1" fill="#0369A1" opacity="0.7"/>
+                    <!-- Verified badge -->
+                    <circle cx="280" cy="116" r="12" fill="#F0FDF4" stroke="#22C55E" stroke-width="1.8"/>
+                    <path d="M274,116 L279,121 L287,110" stroke="#15803D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+                    <!-- Codex labels -->
+                    <text x="245" y="152" font-family="Caveat, cursive" font-size="20" font-weight="700" fill="#0369A1" text-anchor="middle">Codex</text>
+                    <text x="245" y="169" font-family="Caveat, cursive" font-size="13" fill="#0284C7" text-anchor="middle">execution agent</text>
+
+                    <!-- Bottom divider scribble -->
+                    <path d="M32,248 C72,242 110,252 160,246 C210,240 258,252 288,246" stroke="#E7E5E4" stroke-width="1.2" stroke-linecap="round" fill="none"/>
                 </svg>
             </div>
         </div>
