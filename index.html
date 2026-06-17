@@ -59,40 +59,6 @@
         .section { padding: 88px 0; position: relative; }
         .section--alt { background: var(--white); }
 
-        /* FLAG BANNER */
-        .flag-banner {
-            background: var(--amber-light);
-            border-bottom: 2px solid var(--amber-border);
-            padding: 14px 0;
-            position: sticky;
-            top: 0;
-            z-index: 300;
-        }
-        .flag-banner-inner {
-            max-width: 920px;
-            margin: 0 auto;
-            padding: 0 28px;
-            display: flex;
-            align-items: flex-start;
-            gap: 12px;
-        }
-        .flag-icon { font-size: 1rem; flex-shrink: 0; padding-top: 1px; }
-        .flag-text { font-size: 0.82rem; color: #78350F; line-height: 1.6; flex: 1; }
-        .flag-text strong { color: #92400E; }
-        .flag-text code { background: rgba(0,0,0,0.08); padding: 1px 5px; border-radius: 3px; font-size: 0.8rem; font-family: monospace; }
-        .flag-dismiss {
-            font-size: 0.82rem;
-            color: #92400E;
-            font-weight: 600;
-            background: none;
-            border: 1px solid #D97706;
-            padding: 3px 10px;
-            border-radius: 4px;
-            cursor: pointer;
-            flex-shrink: 0;
-            margin-top: 1px;
-        }
-        .flag-dismiss:hover { background: rgba(217,119,6,0.1); }
 
         /* NAV DOTS */
         .nav-dots {
@@ -636,20 +602,6 @@
     </defs>
 </svg>
 
-<!-- CONFIDENTIALITY BANNER -->
-<div class="flag-banner" id="flag-banner">
-    <div class="flag-banner-inner">
-        <span class="flag-icon">⚠️</span>
-        <p class="flag-text">
-            <strong>Review before sharing publicly:</strong>
-            "Man Matters" replaced with "Brand" throughout. "Internal" removed from all headings.
-            Three items to manually review: (1) <em>Codex execution prompt</em> still references <code>AGENTS.md</code> and <code>foundation/category files</code> — internal file naming conventions.
-            (2) <em>Brand OS layer map</em> reveals internal operating model structure (Foundation / Research & Reach / Execution / Feedback).
-            (3) The <code>[path]</code> placeholder implies internal file paths.
-        </p>
-        <button class="flag-dismiss" onclick="document.getElementById('flag-banner').style.display='none'">Dismiss</button>
-    </div>
-</div>
 
 <!-- NAV DOTS -->
 <nav class="nav-dots" aria-label="Page sections">
